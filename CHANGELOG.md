@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2
+
+Changes:
+
+- A review opened by its link syncs like the others.
+- Help drops its website, issue tracker and email.
+
 ## 1.0.1
 
 Changes:
